@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="view-transition" content="same-origin"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vallhiem.com/Media</title>
+    <link rel="Stylesheet" href="Style.Css">
+    <style>
+        /* CSS styles for the gallery and modal overlay */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .block {
+            display: block;
+            width: 30%; /* Adjust width as needed */
+            margin: 10px;
+            height: auto;
+        }
+
+        .overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+        .overlay:target {
+            display: flex; /* Show when targeted */
+        }
+
+        .popup-image {
+            max-width: 90%;
+            max-height: 90%;
+        }
+
+        .close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    z-index: 10000; /* Ensure close button appears on top of everything */
+}
+
+        .close:hover {
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="menu">
+                <img src="image/Logo.png" width="80px" class="logo">
+                <ul>
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="About us.html">About Us</a></li>
+                    <li><a href="Media.html">Media</a></li>
+                    <li><a href="Press.html">Press</a></li>
+                    <li><a href="Support.html">Support</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <div class="background_Media"></div>
+    <div class="Mediamain">
+        <div class="gallery">
+            <a href="#img1">
+                <div class="block"><img src="image/6-buildinggui.png" alt="build Ui" class="Picview"></div>
+            </a>
+            <a href="#img2">
+                <div class="block"><img src="image/11-loxriding.png" alt="lox rider!" class="Picview"></div>
+            </a>
+            <a href="#img3">
+                <div class="block"><img src="image/22-treasureroom2.jpeg" alt="treasureroom2" class="Picview"></div>
+            </a>
+            <a href="#img4">
+                <div class="block"><img src="image/AboutUS.png" alt="Lonely men" class="Picview"></div>
+            </a>
+            <a href="#img5">
+                <div class="block"><img src="image/Backgood.jpg" alt="main background" class="Picview"></div>
+            </a>
+            <a href="#img6">
+                <div class="block"><img src="image/Bogs.jpg" alt="bogs the witch" class="Picview"></div>
+            </a>
+            <a href="#img7">
+                <div class="block"><img src="image/Build.jpg" alt="building1.0" class="Picview"></div>
+            </a>
+            <a href="#img8">
+                <div class="block"><img src="image/Build2.jpg" alt="innerbuilding" class="Picview"></div>
+            </a>
+            <a href="#img9">
+                <div class="block"><img src="image/Buildd.png" alt="building2.0" class="Picview"></div>
+            </a>
+            <a href="#img10">
+                <div class="block"><img src="image/Check1.jpg" alt="dark forests" class="Picview"></div>
+            </a>
+            <a href="#img11">
+                <div class="block"><img src="image/Congquer.png" alt="the root" class="Picview"></div>
+            </a>
+            <a href="#img12">
+                <div class="block"><img src="image/Conquer.jpg" alt="Bow man" class="Picview"></div>
+            </a>
+            <a href="#img13">
+                <div class="block"><img src="image/Cooperate.png" alt="3 people drinking" class="Picview"></div>
+            </a>
+            <a href="#img14">
+                <div class="block"><img src="image/Cooperate2.png" alt="wanderer" class="Picview"></div>
+            </a>
+            <a href="#img15">
+                <div class="block"><img src="image/Craft.jpg" alt="Cooking" class="Picview"></div>
+            </a>
+            <a href="#img16">
+                <div class="block"><img src="image/Crafting.jpg" alt="the maker" class="Picview"></div>
+            </a>
+            <a href="#img17">
+                <div class="block"><img src="image/Crafttting.png" alt="the makers" class="Picview"></div>
+            </a>
+            <a href="#img18">
+                <div class="block"><img src="image/explore.jpg" alt="the lostman" class="Picview"></div>
+            </a>
+            <a href="#img19">
+                <div class="block"><img src="image/Explore2.0.jpg" alt="Sailorman" class="Picview"></div>
+            </a>
+            <a href="#img20">
+                <div class="block"><img src="image/Explore2.jpg" alt="river driver" class="Picview"></div>
+            </a>
+            <a href="#img21">
+                <div class="block"><img src="image/Explorre.jpg" alt="confronters" class="Picview"></div>
+            </a>
+            <a href="#img22">
+                <div class="block"><img src="image/Farming.png" alt="farmer" class="Picview"></div>
+            </a>
+            <a href="#img23">
+                <div class="block"><img src="image/fishh.png" alt="feeshing" class="Picview"></div>
+            </a>
+            <a href="#img24">
+                <div class="block"><img src="image/frostcave6.png" alt="frozen Cave" class="Picview"></div>
+            </a>
+            <a href="#img25">
+                <div class="block"><img src="image/Media...jpg" alt="bob the builder" class="Picview"></div>
+            </a>
+            <a href="#img26">
+                <div class="block"><img src="image/MEdia.2.png" alt="frostcave fight" class="Picview"></div>
+            </a>
+            <a href="#img27">
+                <div class="block"><img src="image/Survive.png" alt="lostman 1.0" class="Picview"></div>
+            </a>
+            <a href="#img28">
+                <div class="block"><img src="image/Skeep.jpg" alt="sailors" class="Picview"></div>
+            </a>
+            <a href="#img29">
+                <div class="block"><img src="image/Support..jpg" alt="tired craftsman" class="Picview"></div>
+            </a>
+            <a href="#img30">
+                <div class="block"><img src="image/Survive2.png" alt="dragon fight" class="Picview"></div>
+            </a>
+        </div>
+        
+        <!-- Hidden overlays for pop-up images -->
+        <div class="overlay" id="img1">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/6-buildinggui.png" alt="build Ui" class="popup-image">
+        </div>
+        <div class="overlay" id="img2">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/11-loxriding.png" alt="lox rider!" class="popup-image">
+        </div>
+        <div class="overlay" id="img3">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/22-treasureroom2.jpeg" alt="treasureroom2" class="popup-image">
+        </div>
+        <div class="overlay" id="img4">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/AboutUS.png" alt="Lonely men" class="popup-image">
+        </div>
+        <div class="overlay" id="img5">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Backgood.jpg" alt="main background" class="popup-image">
+        </div>
+        <div class="overlay" id="img6">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Bogs.jpg" alt="bogs the witch" class="popup-image">
+        </div>
+        <div class="overlay" id="img7">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Build.jpg" alt="building1.0" class="popup-image">
+        </div>
+        <div class="overlay" id="img8">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Build2.jpg" alt="innerbuilding" class="popup-image">
+        </div>
+        <div class="overlay" id="img9">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Buildd.png" alt="building2.0" class="popup-image">
+        </div>
+        <div class="overlay" id="img10">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Check1.jpg" alt="dark forests" class="popup-image">
+        </div>
+        <div class="overlay" id="img11">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Congquer.png" alt="the root" class="popup-image">
+        </div>
+        <div class="overlay" id="img12">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Conquer.jpg" alt="Bow man" class="popup-image">
+        </div>
+        <div class="overlay" id="img13">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Cooperate.png" alt="3 people drinking" class="popup-image">
+        </div>
+        <div class="overlay" id="img14">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Cooperate2.png" alt="wanderer" class="popup-image">
+        </div>
+        <div class="overlay" id="img15">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Craft.jpg" alt="Cooking" class="popup-image">
+        </div>
+        <div class="overlay" id="img16">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Crafting.jpg" alt="the maker" class="popup-image">
+        </div>
+        <div class="overlay" id="img17">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Crafttting.png" alt="the makers" class="popup-image">
+        </div>
+        <div class="overlay" id="img18">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/explore.jpg" alt="the lostman" class="popup-image">
+        </div>
+        <div class="overlay" id="img19">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Explore2.0.jpg" alt="Sailorman" class="popup-image">
+        </div>
+        <div class="overlay" id="img20">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Explore2.jpg" alt="river driver" class="popup-image">
+        </div>
+        <div class="overlay" id="img21">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Explorre.jpg" alt="confronters" class="popup-image">
+        </div>
+        <div class="overlay" id="img22">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Farming.png" alt="farmer" class="popup-image">
+        </div>
+        <div class="overlay" id="img23">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/fishh.png" alt="feeshing" class="popup-image">
+        </div>
+        <div class="overlay" id="img24">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/frostcave6.png" alt="frozen Cave" class="popup-image">
+        </div>
+        <div class="overlay" id="img25">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Media...jpg" alt="bob the builder" class="popup-image">
+        </div>
+        <div class="overlay" id="img26">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/MEdia.2.png" alt="frostcave fight" class="popup-image">
+        </div>
+        <div class="overlay" id="img27">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Survive.png" alt="lostman 1.0" class="popup-image">
+        </div>
+        <div class="overlay" id="img28">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Skeep.jpg" alt="sailors" class="popup-image">
+        </div>
+        <div class="overlay" id="img29">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Support..jpg" alt="tired craftsman" class="popup-image">
+        </div>
+        <div class="overlay" id="img30">
+            <a href="#close" class="close">&times;</a>
+            <img src="image/Survive2.png" alt="dragon fight" class="popup-image">
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>All Rights Reserved Iron Gate Studios, this is a school project for our major subject only</p>
+        <p>This website was created solely for educational purposes. 
+        We drew the concept from the game Valheim, which is a sandbox survival game with a Viking theme.
+        </p>
+    </footer>
+</body>
+</html>

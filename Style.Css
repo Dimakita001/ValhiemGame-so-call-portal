@@ -1,0 +1,873 @@
+@keyframes transitionIn{
+    from{
+        opacity: 0;
+        transform: rotateY(-10deg);
+
+    }
+
+    to {
+        opacity: 1;
+        transform: rotateY(0);
+
+    }
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body {
+    animation: transitionIn 0.75s ease-in-out;
+    
+}
+
+nav{
+    background: #1b1b1b;
+    width: 100%;
+   position: fixed;
+   z-index: 12;
+  
+
+}
+
+.footer p{
+    margin: 0;
+}
+
+.footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    text-align: center;
+    padding: 2px;
+    z-index: 100;
+}
+
+nav .menu{
+    
+    max-width: 1250px;
+    margin: auto;
+    display:  flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+
+}
+.menu .logo img{
+    position: absolute;
+    height: auto;
+    left: 0px;
+    width: 30px;
+
+}
+.menu ul{
+    display: inline-flex;
+}
+
+.menu ul li {
+    list-style: none;
+    margin-left: 7px;
+
+}
+.menu ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.5s ease;
+}
+.menu ul li a:hover{
+    background: white;
+    color: #000;
+}
+.background{
+    background: url(image/Backgood.jpg) no-repeat;
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    min-height: 100vh;
+    
+}
+.background::before{
+    content: '';
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    
+}
+.center{
+    position: absolute;
+    top: 52%;
+    left: 50%;
+    width: 100%;
+    transform: translate(-50%,-50%);
+    padding: 0 20px;
+    text-align: center;
+}
+.center .Title{
+    color: rgb(117, 115, 115);
+    font-size: 350px;
+    font-weight: 1000;
+    padding: 0px;
+}
+.center .Sub_Title{
+    color: rgb(117, 115, 115);
+    font-size: 60px;
+    font-weight: 400;
+}
+.btns{
+    margin-top: 35px;
+}
+
+.btns button{
+    height: 55px;
+    width: 170px;
+    border-radius: 5px;
+    border: none;
+    margin: 0 10px;
+    border: 2px solid rgb(117, 115, 115);
+    font-size: 20px;
+    font-weight: 500;
+    padding: 0 10px;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.5s ease; 
+    color: rgb(117, 115, 115);
+    background: none;
+   
+}
+
+.btns button:hover{
+    background: rgb(186, 183, 183);
+    color: #000;
+   
+}
+/* Support page*/
+.center1{
+    position: absolute;
+    top: 52%;
+    left: 50%;
+    width: 100%;
+    transform: translate(-50%,-50%);
+    padding: 0 20px;
+    text-align: center;
+}
+.Title_Support{
+    color: rgb(117, 115, 115);
+    font-size: 80px;
+    font-weight: 400;
+    text-shadow: 1px 1px 4px #000;
+}
+
+.background_support{
+    background: url(image/Support..jpg) no-repeat;
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    min-height: 100vh;
+   
+}
+/* About us Page*/
+.background_aboutus {
+    background: url(image/frostcave6.png) no-repeat;
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    min-height: 100vh;
+}
+.background_aboutus::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.1); /* Light overlay */
+    backdrop-filter: blur(3px); /* Frosted glass effect */
+    z-index: 1; /* Ensure it's above the background but below other content */
+}
+
+.Aboutus {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    width: 100%;
+    transform: translate(-50%, -50%);
+    padding: 0 20px;
+    text-align: center;
+    z-index: 2; /* Ensure text is above the glass effect */
+}
+.Game{
+    color: rgb(203, 215, 200);
+    text-align: justify;
+}
+.Game h1{
+    padding: 3px;
+    font-size: 80px;
+    text-align: left;
+    top: 40%;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+}
+.Game h2{
+    padding: 0;
+    margin: 0;
+    font-size: 70px;
+    text-align: left;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+    
+}
+.Game p{
+    padding: 2px;
+    margin: 0;
+    text-align: justify;
+    font-size: 40px;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+}
+.Option_btns{
+    margin-top: 20px;
+    top: 120%;
+    left: 20%;
+    position: absolute;
+    
+
+}
+.Option_btns button{
+
+    height: 60px;
+    width: 170px;
+    border-radius: 5px;
+    border: none;
+    margin: 0 10px;
+    border: 2px solid rgb(117, 115, 115);
+    font-size: 20px;
+    font-weight: 500;
+    padding: 0 10px;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.5s ease; 
+    color: rgb(239, 230, 230);
+    background: none;
+}
+.Option_btns button:hover{
+
+    background: rgb(186, 183, 183);
+    color: #000;
+}
+/* Building */
+.background_Building{
+    background: url(image/Build.jpg) no-repeat;
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    min-height: 100vh;
+    
+}
+
+.Build_Option_btns{
+    margin-top: 20px;
+    top: 130%;
+    left: 20%;
+    position: absolute;
+}
+.Build_Option_btns button{
+    height: 60px;
+    width: 170px;
+    border-radius: 5px;
+    border: none;
+    margin: 0 10px;
+    border: 2px solid rgb(117, 115, 115);
+    font-size: 20px;
+    font-weight: 500;
+    padding: 0 10px;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.5s ease; 
+    color: rgb(239, 230, 230);
+    background: none;
+}
+.Build_Option_btns button:hover{
+    background: rgb(186, 183, 183);
+    color: #000;
+}
+
+.BuildingMain {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    width: 100%;
+    transform: translate(-50%, -50%);
+    padding: 0 20px;
+    text-align: center;
+    z-index: 2; 
+}
+.BuildingMain .Upbuild img{
+max-width: 700px;
+float: left;
+border: 2px solid #aba8a8;
+border-radius: 5px;
+margin-right: 15px;
+}
+.BuildingMain .Upbuild h2 {
+    font-size: 120px;
+    padding: 2px;
+    margin: 0;
+    text-align: left;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+}
+.BuildingMain .Upbuild p{
+    padding: 2px;
+    margin: 0;
+    text-align: justify;
+    font-size: 40px;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+}
+/*Crafting */
+.background_Crafting{
+    background: url(image/Craft.jpg) no-repeat;
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    min-height: 100vh;
+}
+.CraftMain{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    width: 100%;
+    transform: translate(-50%,-50%);
+    padding: 0 20px;
+    text-align: center;
+}
+.CraftMain .Upcraft img{
+    max-width: 700px;
+float: left;
+border: 2px solid #1b1b1b;
+border-radius: 5px;
+margin-right: 15px;
+
+}
+.CraftMain .Upcraft h2{
+    font-size: 120px;
+    padding: 2px;
+    margin: 0;
+    text-align: left;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+}
+.CraftMain .Upcraft p{
+    padding: 2px;
+    margin: 0;
+    text-align: justify;
+    font-size: 35px;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+
+}
+.Craft_Option_btns{
+    margin-top: 20px;
+    top: 130%;
+    left: 20%;
+    position: absolute;
+}
+.Craft_Option_btns button{
+    height: 60px;
+    width: 170px;
+    border-radius: 5px;
+    border: none;
+    margin: 0 10px;
+    border: 2px solid rgb(117, 115, 115);
+    font-size: 20px;
+    font-weight: 500;
+    padding: 0 10px;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.5s ease; 
+    color: rgb(239, 230, 230);
+    background: none;
+}
+.Craft_Option_btns button:hover {
+    background: rgb(186, 183, 183);
+    color: #000;
+}
+/* Cooperate*/
+.background_Cooperate{
+    background: url(image/Cooperate2.png) no-repeat;
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    min-height: 100vh;
+}
+.CooperateMain{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    width: 100%;
+    transform: translate(-50%,-50%);
+    padding: 0 20px;
+    text-align: center;
+}
+.CooperateMain .Upcoop img{
+    max-width: 700px;
+    float: left;
+    border: 2px solid #67666b;
+    border-radius: 5px;
+    margin-right: 15px;
+}
+.CooperateMain .Upcoop h2{
+    font-size: 120px;
+    padding: 2px;
+    margin: 0;
+    text-align: left;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+}
+.CooperateMain .Upcoop p{
+    padding: 2px;
+    margin: 0;
+    text-align: justify;
+    font-size: 35px;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+}
+.Coop_Option_btns{
+    margin-top: 20px;
+    top: 130%;
+    left: 20%;
+    position: absolute;
+}
+.Coop_Option_btns button{
+    height: 60px;
+    width: 170px;
+    border-radius: 5px;
+    border: none;
+    margin: 0 10px;
+    border: 2px solid rgb(117, 115, 115);
+    font-size: 20px;
+    font-weight: 500;
+    padding: 0 10px;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.5s ease; 
+    color: rgb(239, 230, 230);
+    background: none;
+}
+.Coop_Option_btns button:hover{
+    background: rgb(186, 183, 183);
+    color: #000;
+}
+/* Survive */
+.Survive_Option_btns{
+    margin-top: 20px;
+    top: 130%;
+    left: 20%;
+    position: absolute;
+}
+.Survive_Option_btns button {
+    height: 60px;
+    width: 170px;
+    border-radius: 5px;
+    border: none;
+    margin: 0 10px;
+    border: 2px solid rgb(117, 115, 115);
+    font-size: 20px;
+    font-weight: 500;
+    padding: 0 10px;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.5s ease; 
+    color: rgb(239, 230, 230);
+    background: none;
+}
+.Survive_Option_btns button :hover{
+    background: rgb(186, 183, 183);
+    color: #000;
+}
+.background_Survive{
+    background: url(image/Survive.png) no-repeat;
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    min-height: 100vh;
+}
+.SurviveMain{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    width: 100%;
+    transform: translate(-50%,-50%);
+    padding: 0 20px;
+    text-align: center;
+}
+.SurviveMain .SurviveUp img{
+    max-width: 700px;
+    float: left;
+    border: 2px solid #252526;
+    border-radius: 5px;
+    margin-right: 15px;
+}
+.SurviveMain .SurviveUp h2{
+    font-size: 120px;
+    padding: 2px;
+    margin: 0;
+    text-align: left;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+}
+.SurviveMain .SurviveUp p{
+    padding: 2px;
+    margin: 0;
+    text-align: justify;
+    font-size: 35px;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+}
+/* Conquer */
+.background_Conquer {
+    background: url(image/Congquer.png) no-repeat;
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    min-height: 100vh;
+}
+.Con_Option_btns{
+    margin-top: 20px;
+    top: 130%;
+    left: 20%;
+    position: absolute;
+}
+.Con_Option_btns button{
+    height: 60px;
+    width: 170px;
+    border-radius: 5px;
+    border: none;
+    margin: 0 10px;
+    border: 2px solid rgb(117, 115, 115);
+    font-size: 20px;
+    font-weight: 500;
+    padding: 0 10px;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.5s ease; 
+    color: rgb(239, 230, 230);
+    background: none;
+}
+.Con_Option_btns button :hover {
+    background: rgb(186, 183, 183);
+    color: #000;
+}
+.ConquerMain {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    width: 100%;
+    transform: translate(-50%,-50%);
+    padding: 0 20px;
+    text-align: center;
+}
+.ConquerMain .UptoConquer img{
+    max-width: 700px;
+    float: left;
+    border: 2px solid #63636b;
+    border-radius: 5px;
+    margin-right: 15px;
+}
+.ConquerMain .UptoConquer h2{
+    font-size: 120px;
+    padding: 2px;
+    margin: 0;
+    text-align: left;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+}
+.ConquerMain .UptoConquer p{
+    padding: 2px;
+    margin: 0;
+    text-align: justify;
+    font-size: 35px;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+}
+/* Explore */
+.background_Explore{
+    background: url(image/Explore2.0.jpg) no-repeat;
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    min-height: 100vh;
+}
+.ExploreMain {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    width: 100%;
+    transform: translate(-50%,-50%);
+    padding: 0 20px;
+    text-align: center;
+}
+.ExploreMain .UptoExplore img{
+    max-width: 700px;
+    float: left;
+    border: 2px solid #63636b;
+    border-radius: 5px;
+    margin-right: 15px;
+}
+.ExploreMain .UptoExplore h2{
+    font-size: 120px;
+    padding: 2px;
+    margin: 0;
+    text-align: left;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+}
+.ExploreMain .UptoExplore p{
+    padding: 2px;
+    margin: 0;
+    text-align: justify;
+    font-size: 35px;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+}
+.Explore_Option_btns{
+    margin-top: 20px;
+    top: 130%;
+    left: 20%;
+    position: absolute;
+}
+.Explore_Option_btns button {
+    height: 60px;
+    width: 170px;
+    border-radius: 5px;
+    border: none;
+    margin: 0 10px;
+    border: 2px solid rgb(117, 115, 115);
+    font-size: 20px;
+    font-weight: 500;
+    padding: 0 10px;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.5s ease; 
+    color: rgb(239, 230, 230);
+    background: none;
+}
+.Explore_Option_btns button :hover{
+    background: rgb(186, 183, 183);
+    color: #000;
+}
+
+/* Media */
+
+.background_Media{
+    background: url(image/MEdia.2.png) no-repeat;
+    height: 100vh; /* Fills the viewport height */
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: fixed; /* Changed to fixed to prevent scrolling */
+    z-index: -1;
+}
+.Mediamain{
+    position: relative;
+    width: 60%;
+    margin:auto;
+    padding: 10px 20px;
+    overflow: hidden;
+    text-align: center;
+}
+/* Press */
+
+.background-container{
+
+    background: url(image/swamp-left.jpg) no-repeat;
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    min-height: 100vh;
+
+}
+
+.corner-card {
+    position: absolute;
+    top: 45%;   /* Centers it vertically */
+    right: 6%; /* Distance from the right of the viewport */
+    transform: translateY(-50%); /* Adjusts the position to truly center vertically */
+    width: 40%; /* Set width as needed */
+    padding: 20px;
+    background: rgba(82, 78, 78, 0.2);  /* Semi-transparent background */
+    backdrop-filter: blur(3px);            /* Glass blur effect */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Light border for glass look */
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft shadow for depth */
+    color: #fff; /* Text color */
+    z-index: 1000; /* Keeps it on top of other elements */
+   
+}
+
+.corner-card h1 {
+    margin: 5px;
+    font-size: 65px;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+}
+
+.corner-card h2 {
+    margin: 5px;
+    font-size: 45px;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+}
+
+.corner-card p {
+    margin: 10px 0 0;
+    font-size: 25px;
+    color: rgb(212, 209, 209);
+    text-shadow: 1px 1px 4px #000;
+}
+
+.social-icons {
+    display: flex;         /* Aligns icons in a row */
+    gap: 30px;
+    margin-top: 15px;
+}
+
+.icon-button {
+    display: flex;         /* Flex to center icon */
+    align-items: center;   /* Centers the icon vertically */
+    justify-content: center; /* Centers the icon horizontally */
+    width: 40px;          /* Set width for clickable area */
+    height: 40px;         /* Set height for clickable area */
+    background-color: rgba(82, 78, 78, 0.2); /* Default background color */
+    color: #fff;          /* Icon color */
+    text-decoration: none; /* Removes underline */
+    border-radius: 5px;   /* Rounded corners */
+    transition: background-color 0.3s ease; /* Smooth transition for hover */
+}
+
+.icon-button:hover {
+    background-color: rgb(33, 25, 25); /* Darker color on hover */
+    
+}
+
+.icon-button i {
+    font-size: 35px;       /* Adjust icon size */
+}
+
+/* Optional: Add specific colors for each icon */
+.icon-button .fa-youtube { color: rgba(15, 221, 43, 0.832); }
+.icon-button .fa-discord { color: rgb(15, 221, 43, 0.832); }
+.icon-button .fa-facebook { color: rgba(15, 221, 43, 0.832); }
+.icon-button .fa-instagram { color: rgb(15, 221, 43, 0.832); }
+.icon-button .fa-tiktok { color: rgb(15, 221, 43, 0.832); }
+.icon-button .fa-reddit { color: rgb(15, 221, 43, 0.832); }
+
+
+.input-group {
+    margin-bottom: 15px;        /* Space between input fields */
+}
+
+label {
+    display: block;             /* Makes label take full width */
+    margin-bottom: 5px;        /* Space between label and input */
+}
+
+input[type="text"] {
+    
+    width: 100%;                /* Full width */
+    padding: 12px;              /* Padding inside input */
+    border: 1px solid #ccc;     /* Border styling */
+    border-radius: 5px;        /* Rounded corners */
+    background: rgba(116, 107, 107, 0.5); /* Background with some transparency */
+    color: rgb(240, 230, 230);
+    
+}
+
+.custom-checkbox {
+    display: flex;
+    align-items: center; /* Align checkbox and label vertically */
+    color: #fff; /* Text color */
+    cursor: pointer; /* Pointer cursor for better UX */
+}
+
+.custom-checkbox input {
+    display: none; /* Hide the default checkbox */
+}
+
+.checkmark {
+    width: 20px;             /* Width of custom checkbox */
+    height: 20px;            /* Height of custom checkbox */
+    border: 2px solid rgb(39, 36, 36);  /* Border color */
+    border-radius: 4px;      /* Rounded corners */
+    margin-right: 10px;      /* Space between checkbox and label text */
+    position: relative;       /* Positioning context for the checkmark */
+    background-color: #fff;   /* Background color */
+    transition: background-color 0.3s ease, border-color 0.3s ease; /* Smooth transition */
+}
+
+/* When the checkbox is checked, change the styles */
+.custom-checkbox input:checked + .checkmark {
+    background-color: rgb(39, 36, 36); /* Background color when checked */
+    border-color: rgb(39, 36, 36);     /* Border color when checked */
+}
+
+/* Add a checkmark using a pseudo-element */
+.custom-checkbox input:checked + .checkmark::after {
+    content: ""; /* Required to display pseudo-element */
+    position: absolute; /* Positioning for the checkmark */
+    left: 5px;         /* Adjust left position for better alignment */
+    top: 1px;          /* Position checkmark */
+    width: 5px;        /* Width of checkmark */
+    height: 10px;      /* Height of checkmark */
+    border: solid white; /* Checkmark color */
+    border-width: 0 2px 2px 0; /* Make a checkmark shape */
+    transform: rotate(45deg); /* Rotate to form a checkmark */
+}
+
+
+.submit-button {
+    background-color: rgb(39, 36, 36); /* Button color */
+    color: #fff;                /* Text color */
+    border: none;               /* Remove border */
+    padding: 10px 15px;        /* Padding inside button */
+    border-radius: 5px;        /* Rounded corners */
+    cursor: pointer;            /* Pointer cursor on hover */
+    font-size: 20px;            /* Font size */
+    transition: background-color 0.3s ease; /* Smooth transition */
+}
+
+.submit-button:hover {
+    background: rgb(186, 183, 183);
+    color: #000;
+}
